@@ -1,4 +1,9 @@
 # Changelog
+**0.0.34**
+- AR added!
+- CS added!
+- New contributor: Tienei.
+
 **v0.0.33**
 - Fixed crash after finishing second song
 - Added cursor
