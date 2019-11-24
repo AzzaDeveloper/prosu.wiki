@@ -1,11 +1,11 @@
 ### Documentation
 
-lorem
+[prosu](https://github.com/AzzaDeveloper/prosu/wiki/prosu)
 
-ispum
+[c_config](https://github.com/AzzaDeveloper/prosu/wiki/c_config)
 
-dolar
+[c_states](https://github.com/AzzaDeveloper/prosu/wiki/c_states)
 
-sit
-a
-met
+[s_selection](https://github.com/AzzaDeveloper/prosu/wiki/s_selection)
+
+[s_standard](https://github.com/AzzaDeveloper/prosu/wiki/s_standard)
