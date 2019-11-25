@@ -1,4 +1,7 @@
 # Changelog
+**v0.0.41**
+- Added a FPS counter.
+
 **v0.0.4**
 - Circles now fade in.
 - Clicking is (somewhat) implemented!
