@@ -1,5 +1,9 @@
-# Documentation
+## Info
+[Home](https://github.com/AzzaDeveloper/prosu/wiki/Home)
 
+[Changelog](https://github.com/AzzaDeveloper/prosu/wiki/Changelog)
+
+## Documentation
 [prosu](https://github.com/AzzaDeveloper/prosu/wiki/prosu)
 
 **c_**
