@@ -1,4 +1,8 @@
 # Changelog
+**0.0.4**
+- Circles now fade in.
+- Clicking is (somewhat) implemented!
+
 **0.0.34**
 - AR added!
 - CS added!
