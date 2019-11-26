@@ -1,4 +1,7 @@
 # Changelog
+**v0.0.42**
+- Song selection screen improving.
+
 **v0.0.41**
 - Added a FPS counter.
 
