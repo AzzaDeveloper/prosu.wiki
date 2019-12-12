@@ -1,6 +1,12 @@
 # Changelog
+**v0.0.5**
+- Huge performance fix while playing
+- Now includes a menu. (Options are WIP)
+- Difficulty calculations improvements
+- Clicking improvements
+
 **v0.0.42**
-- Song selection screen improving.
+- Song selection screen improvement.
 
 **v0.0.41**
 - Added a FPS counter.
